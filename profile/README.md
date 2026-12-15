@@ -8,7 +8,7 @@ We are currently in need of more members for our team such as designers, 3D asse
 
 Our published projects, available to play on itch.io:
 
-- **[The Loom Project](https://shurme.itch.io/the-loom-project)** — Developed by Flawedbits Productions.
+- **[The Loom Project](https://shurme.itch.io/the-loom-project)** — A game concept developed by Flawedbits Productions.
 - **[The Kill](https://y0wa.itch.io/the-kill)** — A game developed during the NEI-ISEP GameJam 2026.
 
 # 🗂️ Current Projects
