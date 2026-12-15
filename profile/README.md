@@ -4,6 +4,13 @@
 Welcome to Flawedbits Productions, a startup studio mainly focused on game development.
 We are currently in need of more members for our team such as designers, 3D assets modelers and developers with experience with unity or gamemaker, if you are interested let us know at flawedbits@gmail.com.
 
+# 🎮 Published Games
+
+Our published projects, available to play on itch.io:
+
+- **[The Loom Project](https://shurme.itch.io/the-loom-project)** — Developed by Flawedbits Productions.
+- **[The Kill](https://y0wa.itch.io/the-kill)** — A game developed during the NEI-ISEP GameJam 2026.
+
 # 🗂️ Current Projects
 - The Loom Project
 - The Engine (Private Repository - Spoilers)
